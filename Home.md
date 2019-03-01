@@ -111,10 +111,10 @@ Elikatze iturria | IN 230V OUT 5V 2,5A | 2 | 7,69€ | 15,38€
 Erresistentziak | 220 ohm | 16 | 0,02€ | 4,01€
 PCB xafla | Aurpegi bat | 2 | 0,59€ | 10,99€
 Sensorea | 5V | 4 | 0,92€ | 4,60€
-Led | 1,8V-2V |  ||
-||||
-||||
-||||
+Led | 1,8V-2V | 8 | 0,06€ | 5,99€
+Sakagailua | 250V/5A | 8 | 4,01€ | 32,08€
+Elementua | Lana | Orduak | Prezioa orduko | Guztira
+M.O. | Hardware & Software | 90 | 8€ | 720€
 
 ## KONKLUSIOAK/ONDORIOAK
 
