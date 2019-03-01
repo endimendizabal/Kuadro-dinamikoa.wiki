@@ -87,6 +87,10 @@ PCA | 3,3V-6V | 2 | 2,55€ | 5,10€
 ATmega | 1,8-5V | 2 | 3,03€ | 6,06€
 Konektorea | 300V 16A | 12 | 0,28€ | 3,36€
 Elikatze iturria | IN 230V OUT 5V 2,5A | 2 | 7,69€ | 15,38€
+Erresistentziak | 220 ohm | 16 | 0,02€ | 4,01€
+PCB xafla | Aurpegi bat | 2 | 0,59€ | 10,99€
+Sensorea | 5V | 4 | 0,92€ | 4,60€
+Led | 1,8V-2V |  ||
 ||||
 ||||
 ||||
