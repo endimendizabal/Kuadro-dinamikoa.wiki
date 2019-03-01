@@ -93,7 +93,7 @@ Gero, PCB elikatze plaka elikatuko dugu. Segundu batzuk itxarongo ditugu eta PCA
 Azkenik, markoan dauden pultsagailuetako bat sakatu ezgero, pultsagailu horri dagokion leda piztu egingo dela ikusiko dugu. Baita pultsagailu bakoitzak programatua duen mugimendua ere.
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/endimendizabal/Kuadro-dinamikoa/blob/master/Captura.PNG%207.PNG">
+  <img width="460" height="300" src="https://github.com/endimendizabal/Kuadro-dinamikoa/blob/master/Captura.PNG%208.PNG">
 </p>
 
 <p align="center">8. Koadroa prest eta elikatuta
