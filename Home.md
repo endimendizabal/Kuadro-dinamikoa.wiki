@@ -14,7 +14,15 @@ Montatze prozesua hasteko, arduino  eta serbo batekin proba batzuk egin genituen
 
 Segidan, Arduinoa erabili ordez ATMega mikrokontrolagailua atera eta PCB plaka bat Proteusen diseinatu  eta honekin batera elikatze iturri plaka bat ere diseinatu genuen plaka eta txip guztiak elikatzeko.
 
-1. ATmega proteus eskema
+<p align="center">
+  <img width="460" height="300" src="https://github.com/endimendizabal/Kuadro-dinamikoa/blob/master/Captura.PNG">
+</p>
+
+ <p align="center">1. ATmega proteus eskema
+
+<p align="center">
+  <img width="460" height="300" src="https://github.com/endimendizabal/Kuadro-dinamikoa/blob/master/Captura.PNG">
+</p>
 
 2. Elikatze iturri plaka
 
