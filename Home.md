@@ -115,7 +115,7 @@ Led | 1,8V-2V | 8 | 0,06€ | 5,99€
 Sakagailua | 250V/5A | 8 | 4,01€ | 32,08€
 Elementua | Lana | Orduak | Prezioa orduko | Guztira
 M.O. | Hardware & Software | 90 | 8€ | 720€
-||| Totala: | 899,53€
+ | | | | Totala: | 899,53€
 
 ## KONKLUSIOAK/ONDORIOAK
 
