@@ -57,7 +57,7 @@ Azkenik  bi plaka, serbo, sakagailu, sensore eta Ledak txasisean jarri eta atzet
 Kableak ez apurtzeko edo tolesteko atzeko partean metrakilatozko xafla bat jarri genion altuera egoki batean.
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/endimendizabal/Kuadro-dinamikoa/blob/master/Captura.PNG%206.PNG">
+  <img width="460" height="300" src="https://github.com/endimendizabal/Kuadro-dinamikoa/blob/master/Captura.PNG%207.PNG">
 </p>
 
 <p align="center">7. Koadroa atzeko partetik muntatu aurretik
@@ -92,7 +92,11 @@ Gero, PCB elikatze plaka elikatuko dugu. Segundu batzuk itxarongo ditugu eta PCA
 
 Azkenik, markoan dauden pultsagailuetako bat sakatu ezgero, pultsagailu horri dagokion leda piztu egingo dela ikusiko dugu. Baita pultsagailu bakoitzak programatua duen mugimendua ere.
 
-8. Koadroa prest eta elikatuta
+<p align="center">
+  <img width="460" height="300" src="https://github.com/endimendizabal/Kuadro-dinamikoa/blob/master/Captura.PNG%207.PNG">
+</p>
+
+<p align="center">8. Koadroa prest eta elikatuta
 
 
 ## AURREKONTUA		
