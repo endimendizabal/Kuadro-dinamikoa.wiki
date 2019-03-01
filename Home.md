@@ -48,7 +48,7 @@ Bi plaka hauek soldatzean arduino programa egiten hasi ginen eta aldi berean ser
 Geroago txukunago eta artistaren modura egiteko isis ares programan plano bat egin genuen erabiliko dugun pultsadore, led eta sentsore guztiekin. artxibo honek IBIL LASER enpresara bidali eta beraiek laser makina batean eraiki zuten.
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/endimendizabal/Kuadro-dinamikoa/blob/master/Captura.PNG%205.PNG">
+  <img width="460" height="300" src="https://github.com/endimendizabal/Kuadro-dinamikoa/blob/master/Captura.PNG%206.PNG">
 </p>
 
 <p align="center">6. IBIL LASER enpresak egindako txasisa
@@ -56,7 +56,11 @@ Geroago txukunago eta artistaren modura egiteko isis ares programan plano bat eg
 Azkenik  bi plaka, serbo, sakagailu, sensore eta Ledak txasisean jarri eta atzetik beraien konexioa egin genuen. Dena txukun egoteko brida batzuekin kableak lotu genituen.
 Kableak ez apurtzeko edo tolesteko atzeko partean metrakilatozko xafla bat jarri genion altuera egoki batean.
 
-7. Koadroa atzeko partetik muntatu aurretik
+<p align="center">
+  <img width="460" height="300" src="https://github.com/endimendizabal/Kuadro-dinamikoa/blob/master/Captura.PNG%206.PNG">
+</p>
+
+<p align="center">7. Koadroa atzeko partetik muntatu aurretik
 
 
 ## FUNTZIONAMENDUA
