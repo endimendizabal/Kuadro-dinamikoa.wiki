@@ -72,12 +72,16 @@ Azkenik, markoan dauden pultsagailuetako bat sakatu ezgero, pultsagailu horri da
 
 ## AURREKONTUA		
 
-Elementua     | Balioa  |  Kantitatea  |  Prezioa Unitateko  |  Balio totala €-tan
-    --------------------- | ---------------------
+Elementua | Balioa | Kantitatea | Prezioa Unitateko | Balio totala €-tan
+    --------------------- | --------------------- | --------------------- | --------------------- | ---------------------
     Servo | 3V-7,3V | 32 | 2,29€ | 91,96€
     PCA | 3,3V-6V | 2 | 2,55€ | 5,10€
     ATmega | 1,8-5V | 2 | 3,03€ | 6,06€
 
+Primer Encabezado     | Segundo Encabezado
+    --------------------- | ---------------------
+    Contenido de la celda | Contenido de la celda
+    Contenido de la celda | Contenido de la celda
 
 ## KONKLUSIOAK/ONDORIOAK
 
