@@ -33,13 +33,17 @@ Honen Ondoren,  Circuitcam programan sartu eta LPKF imprimagailuan imprimitu gen
 <p align="center">3. ATmega plaka imprimatuta
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/endimendizabal/Kuadro-dinamikoa/blob/master/Captura.PNG%204.PNG>
+  <img width="460" height="300" src="https://github.com/endimendizabal/Kuadro-dinamikoa/blob/master/Captura.PNG%204.PNG">
 </p>
 <p align="center"> 4. Elikatze plaka imprimatuta
 
 Bi plaka hauek soldatzean arduino programa egiten hasi ginen eta aldi berean serboak leku finko batean jartzeko aluminiozko txasis bat eraiki genuen.
 
-5. txasisaren lehenengo prototipoa
+<p align="center">
+  <img width="460" height="300" src="https://github.com/endimendizabal/Kuadro-dinamikoa/blob/master/Captura.PNG%204.PNG">
+</p>
+
+<p align="center">5. txasisaren lehenengo prototipoa
 
 Geroago txukunago eta artistaren modura egiteko isis ares programan plano bat egin genuen erabiliko dugun pultsadore, led eta sentsore guztiekin. artxibo honek IBIL LASER enpresara bidali eta beraiek laser makina batean eraiki zuten.
 
