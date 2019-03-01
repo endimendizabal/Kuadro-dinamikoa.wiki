@@ -77,11 +77,11 @@ Elementua | Balioa | Kantitatea | Prezioa Unitateko | Balio totala €-tan
 Servo | 3V-7,3V | 32 | 2,29€ | 91,96€
 PCA | 3,3V-6V | 2 | 2,55€ | 5,10€
 ATmega | 1,8-5V | 2 | 3,03€ | 6,06€
-
-Primer encabezado | Segundo encabezado
------------- | -------------
-Contenido de la celda 1 | Contenido de la celda 2
-Contenido en la primera columna | Contenido en la segunda columna
+Konektorea | 300V 16A | 12 | 0,28€ | 3,36€
+Elikatze iturria | IN 230V OUT 5V 2,5A | 2 | 7,69€ | 15,38€
+||||
+||||
+||||
 
 ## KONKLUSIOAK/ONDORIOAK
 
