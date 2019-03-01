@@ -33,7 +33,7 @@ Honen Ondoren,  Circuitcam programan sartu eta LPKF imprimagailuan imprimitu gen
 <p align="center">3. ATmega plaka imprimatuta
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/endimendizabal/Kuadro-dinamikoa/blob/master/Captura.PNG%203.PNG">
+  <img width="460" height="300" src="https://github.com/endimendizabal/Kuadro-dinamikoa/blob/master/Captura.PNG%204.PNG>
 </p>
 <p align="center"> 4. Elikatze plaka imprimatuta
 
