@@ -28,9 +28,9 @@ Segidan, Arduinoa erabili ordez ATMega mikrokontrolagailua atera eta PCB plaka b
 
 Honen Ondoren,  Circuitcam programan sartu eta LPKF imprimagailuan imprimitu genituen bi plakak. Kontuan izan behar dugu plaka hauek aurpegi batean inprimatuta daudela goiko aldean elementuak jartzeko.
 <p align="center">
-  <img width="460" height="300" src="https://github.com/endimendizabal/Kuadro-dinamikoa/blob/master/Captura.PNG">
+  <img width="460" height="300" src="https://github.com/endimendizabal/Kuadro-dinamikoa/blob/master/Captura.PNG%203.PNG">
 </p>
-3. ATmega plaka imprimatuta
+<p align="center">3. ATmega plaka imprimatuta
 
 4. Elikatze plaka imprimatuta
 
