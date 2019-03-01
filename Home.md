@@ -14,5 +14,77 @@ Montatze prozesua hasteko, arduino  eta serbo batekin proba batzuk egin genituen
 
 Segidan, Arduinoa erabili ordez ATMega mikrokontrolagailua atera eta PCB plaka bat Proteusen diseinatu  eta honekin batera elikatze iturri plaka bat ere diseinatu genuen plaka eta txip guztiak elikatzeko.
 
-<img src="https://drive.google.com/open?id=1Nr3TDD3g4eT7q55KvkTYXuPNIQcoW798" />
+1. ATmega proteus eskema
 
+2. Elikatze iturri plaka
+
+Honen Ondoren,  Circuitcam programan sartu eta LPKF imprimagailuan imprimitu genituen bi plakak. Kontuan izan behar dugu plaka hauek aurpegi batean inprimatuta daudela goiko aldean elementuak jartzeko.
+
+3. ATmega plaka imprimatuta
+
+4. Elikatze plaka imprimatuta
+
+Bi plaka hauek soldatzean arduino programa egiten hasi ginen eta aldi berean serboak leku finko batean jartzeko aluminiozko txasis bat eraiki genuen.
+
+5. txasisaren lehenengo prototipoa
+
+Geroago txukunago eta artistaren modura egiteko isis ares programan plano bat egin genuen erabiliko dugun pultsadore, led eta sentsore guztiekin. artxibo honek IBIL LASER enpresara bidali eta beraiek laser makina batean eraiki zuten.
+
+6. IBIL LASER enpresak egindako txasisa
+
+Azkenik  bi plaka, serbo, sakagailu, sensore eta Ledak txasisean jarri eta atzetik beraien konexioa egin genuen. Dena txukun egoteko brida batzuekin kableak lotu genituen.
+Kableak ez apurtzeko edo tolesteko atzeko partean metrakilatozko xafla bat jarri genion altuera egoki batean.
+
+7. Koadroa atzeko partetik muntatu aurretik
+
+
+## FUNTZIONAMENDUA
+
+Bi funtzionamendu diferente sortu ditugu proiektu honetan.
+lehendabizi ikusleak erraz ulertzeko 4 sakagailu jarri ditugu bakoitza led bat eta mugimendu bat edukiko du.
+Beste funtzionamendu bat interaktibotasuna handitzeko 2 sensorekin beste mugimendu batzuk egitea izan da.
+
+### PCA9685
+
+Plaka honek 16 servoak kontrolatzeko balio du, eta ATMega328p plakara konektatzen da I2C konexioarekin.
+
+### ATmega328p
+
+Proiektua karakteristika berezi batzuk dauzka eta honek da horietako bat. Arduino baten ordez erabili dugu bere prozesadorea eta PCB plaka bat diseinatu diogu sarrera irteerak lotzeko.
+
+### Elikatze iturri plaka
+
+PCB bat diseinatu egin behar genuen ATmega dagoen PCB plaka eta PCA9685 plaka alimentatzeko, zirkuitu osoa 5 voltiotan alimentatzen dugu. 
+
+
+## MARTXAN JARTZEA ETA DOIKETAK
+
+Lehenengo ATMega txipa arduinoarekin konektatu eta programa kargatuko dugu.
+
+Ondoren, ATMega txipa, ATMegarako egin dugun plakan txertatuko dugu.
+
+Gero, PCB elikatze plaka elikatuko dugu. Segundu batzuk itxarongo ditugu eta PCA txiparen led gorria pizten denean prest egongo dela baieztatu dezakegu.
+
+Azkenik, markoan dauden pultsagailuetako bat sakatu ezgero, pultsagailu horri dagokion leda piztu egingo dela ikusiko dugu. Baita pultsagailu bakoitzak programatua duen mugimendua ere.
+
+8. Koadroa prest eta elikatuta
+
+
+## AURREKONTUA		
+
+taula
+
+
+## KONKLUSIOAK/ONDORIOAK
+
+### Akatsak:
+- Erosi genuen serbo batzuk eta tope batzuk kentzen izorratu genitun.
+- txasis bat egin genuen aluminioarekin eta txukunago eta hobeto egoteko proteusen plano bat egin genuen baino oso fina atera zen azkenean.
+- sakagailu gehiago behar genituen eta plaka berriro aldatu eta inprimatu  behar genuen.
+- elikatze plakan zuloak txikiegi geratu ziren eta plaka berriro egin genuen zuloak bat egiteko.
+
+
+## ERREFERENTZIAK
+ATmegaren konexioak begiratzeko erabili genuen web-a
+
+PCA konexioak jakiteko erabili dugun web-a
