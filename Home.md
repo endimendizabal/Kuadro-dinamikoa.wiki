@@ -40,14 +40,18 @@ Honen Ondoren,  Circuitcam programan sartu eta LPKF imprimagailuan imprimitu gen
 Bi plaka hauek soldatzean arduino programa egiten hasi ginen eta aldi berean serboak leku finko batean jartzeko aluminiozko txasis bat eraiki genuen.
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/endimendizabal/Kuadro-dinamikoa/blob/master/Captura.PNG%204.PNG">
+  <img width="460" height="300" src="https://github.com/endimendizabal/Kuadro-dinamikoa/blob/master/Captura.PNG%205.PNG">
 </p>
 
 <p align="center">5. txasisaren lehenengo prototipoa
 
 Geroago txukunago eta artistaren modura egiteko isis ares programan plano bat egin genuen erabiliko dugun pultsadore, led eta sentsore guztiekin. artxibo honek IBIL LASER enpresara bidali eta beraiek laser makina batean eraiki zuten.
 
-6. IBIL LASER enpresak egindako txasisa
+<p align="center">
+  <img width="460" height="300" src="https://github.com/endimendizabal/Kuadro-dinamikoa/blob/master/Captura.PNG%205.PNG">
+</p>
+
+<p align="center">6. IBIL LASER enpresak egindako txasisa
 
 Azkenik  bi plaka, serbo, sakagailu, sensore eta Ledak txasisean jarri eta atzetik beraien konexioa egin genuen. Dena txukun egoteko brida batzuekin kableak lotu genituen.
 Kableak ez apurtzeko edo tolesteko atzeko partean metrakilatozko xafla bat jarri genion altuera egoki batean.
