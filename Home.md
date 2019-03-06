@@ -10,9 +10,9 @@ Horrela, guri beste pertsona batzuen proiektuak lagungarri izan zaizkigun bezala
 
 ## MUNTAIAREN PROZEDURA
 
-Muntai prozedurarekin hasteko, arduino  eta serbo batekin hainbat proba egin genituen, proba horien emaitza positiboa lortu ondoren PCA9685* txipa arduinora konektatu genuen eta ondoren 16 serboak PCA9685 txipera.
+Muntai prozedurarekin hasteko, arduino  eta serbo batekin hainbat proba egin genituen, proba horien emaitza positiboa lortu ondoren PCA9685[1] txipa arduinora konektatu genuen eta ondoren 16 serboak PCA9685 txipera.
 
-Segidan, Arduinoa erabili ordez ATMega* mikrokontrolagailua atera eta PCB plaka bat Proteusen diseinatu  eta honekin batera elikatze iturri plaka bat ere diseinatu genuen plaka eta txip guztiak elikatzeko.
+Segidan, Arduinoa erabili ordez ATMega[2] mikrokontrolagailua atera eta PCB plaka bat Proteusen diseinatu  eta honekin batera elikatze iturri plaka bat ere diseinatu genuen plaka eta txip guztiak elikatzeko.
 
 <p align="center">
   <img width="460" height="300" src="https://github.com/endimendizabal/Kuadro-dinamikoa/blob/master/Captura.PNG">
