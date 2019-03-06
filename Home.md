@@ -1,6 +1,6 @@
 ## HELBURUA
 
-Bi helburu nagusi bereizten ditugu.
+Bi helburu nagusi bereizten ditugu. 2<sup> 
 
 Gure proiektuaren helburu nagusietako bat artistarekin elkar lanean ibiltzea eta koadro dinamikoa bere erakusketara eramatea izango da. 
 Bestalde, bigarren helburu nagusia, hemen ikusten duzuen Github plataforman gure proiektuaren dokumentua sortzea izango da eta dokumentu hau edonoren eskura uztea. 
