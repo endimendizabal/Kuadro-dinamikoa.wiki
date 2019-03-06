@@ -1,6 +1,6 @@
 ## HELBURUA
 
-Bi helburu nagusi bereizten ditugu. 2<sup> 
+Bi helburu nagusi bereizten ditugu.  
 
 Gure proiektuaren helburu nagusietako bat artistarekin elkar lanean ibiltzea eta koadro dinamikoa bere erakusketara eramatea izango da. 
 Bestalde, bigarren helburu nagusia, hemen ikusten duzuen Github plataforman gure proiektuaren dokumentua sortzea izango da eta dokumentu hau edonoren eskura uztea. 
@@ -10,9 +10,9 @@ Horrela, guri beste pertsona batzuen proiektuak lagungarri izan zaizkigun bezala
 
 ## MUNTAIAREN PROZEDURA
 
-Muntai prozedurarekin hasteko, arduino  eta serbo batekin hainbat proba egin genituen, proba horien emaitza positiboa lortu ondoren PCA9685[1] txipa arduinora konektatu genuen eta ondoren 16 serboak PCA9685 txipera.
+Muntai prozedurarekin hasteko, arduino  eta serbo batekin hainbat proba egin genituen, proba horien emaitza positiboa lortu ondoren PCA9685<sup>1 txipa arduinora konektatu genuen eta ondoren 16 serboak PCA9685 txipera.
 
-Segidan, Arduinoa erabili ordez ATMega[2] mikrokontrolagailua atera eta PCB[4] plaka bat Proteusen diseinatu  eta honekin batera elikatze iturri plaka bat[3] ere diseinatu genuen plaka eta txip guztiak elikatzeko.
+Segidan, Arduinoa erabili ordez ATMega<sup>2 mikrokontrolagailua atera eta PCB<sup>4 plaka bat Proteusen diseinatu  eta honekin batera elikatze iturri plaka bat<sup>3 ere diseinatu genuen plaka eta txip guztiak elikatzeko.
 
 <p align="center">
   <img width="460" height="300" src="https://github.com/endimendizabal/Kuadro-dinamikoa/blob/master/Captura.PNG">
@@ -69,19 +69,19 @@ Bi funtzionamendu diferente sortu ditugu proiektu honetan.
 lehendabizi ikusleak erraz ulertzeko 4 sakagailu jarri ditugu bakoitza led bat eta mugimendu bat edukiko du.
 Beste funtzionamendu bat interaktibotasuna handitzeko 2 sensorekin beste mugimendu batzuk egitea izan da.
 
-### PCA9685[1]
+### PCA9685<sup>1
 
 Plaka honek 16 servoak kontrolatzeko balio du, eta ATMega328p plakara konektatzen da I2C konexioarekin.
 
-### ATmega328p[2]
+### ATmega328p<sup>2
 
 Proiektua karakteristika berezi batzuk dauzka eta honek da horietako bat. Arduino baten ordez erabili dugu bere prozesadorea eta PCB plaka bat diseinatu diogu sarrera irteerak lotzeko.
 
-### Elikatze iturri plaka[3]
+### Elikatze iturri plaka<sup>3
 
 PCB bat diseinatu egin behar genuen ATmega dagoen PCB plaka eta PCA9685 plaka alimentatzeko, zirkuitu osoa 5 voltiotan alimentatzen dugu. 
 
-### PCB[4]
+### PCB<sup>4
 
 Printed circuit board-eri deritzo ingelesez. Zirkuitu integratuak imprimatzen diren kobreko xaflak dira.
 
