@@ -10,7 +10,7 @@ Horrela, guri beste pertsona batzuen proiektuak lagungarri izan zaizkigun bezala
 
 ## MUNTAIAREN PROZEDURA
 
-Muntai prozedurari hasiera emateko, arduino  eta serbo batekin hainbat proba egin genituen, proba horien emaitza positiboa lortu ondoren PCA9685* txipa arduinora konektatu genuen eta ondoren 16 serboak PCA9685 txipera.
+Muntai prozedurarekin hasteko, arduino  eta serbo batekin hainbat proba egin genituen, proba horien emaitza positiboa lortu ondoren PCA9685* txipa arduinora konektatu genuen eta ondoren 16 serboak PCA9685 txipera.
 
 Segidan, Arduinoa erabili ordez ATMega mikrokontrolagailua atera eta PCB plaka bat Proteusen diseinatu  eta honekin batera elikatze iturri plaka bat ere diseinatu genuen plaka eta txip guztiak elikatzeko.
 
