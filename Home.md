@@ -53,6 +53,10 @@ Geroago, txukunago eta artistaren nahietara moldatzeko, isis ares programan plan
   <img width="300" height="400" src="https://github.com/endimendizabal/Kuadro-dinamikoa/blob/master/Captura.PNG%206.PNG">
 </p>
 
+<p align="center">
+  <img width="300" height="400" src="https://github.com/endimendizabal/Kuadro-dinamikoa/blob/master/Captura.PNG%206.PNG">
+</p>
+
 <p align="center">6. IBIL LASER enpresak egindako txasisa
 
 Azkenik  bi plaka, serbo, sakagailu, sensore eta Ledak txasisean jarri eta atzetik beraien konexioa egin genuen. Dena txukun egoteko brida batzuekin kableak lotu genituen.
