@@ -52,9 +52,8 @@ Geroago, txukunago eta artistaren nahietara moldatzeko, isis ares programan plan
 <p align="center">
   <img width="300" height="400" src="https://github.com/endimendizabal/Kuadro-dinamikoa/blob/master/Captura.PNG%206.PNG">
 </p>
-
 <p align="center">
-  <img width="300" height="400" src="https://github.com/endimendizabal/Kuadro-dinamikoa/blob/master/Captura.PNG%206.PNG">
+  <img width="300" height="400" src="https://github.com/endimendizabal/Kuadro-dinamikoa/blob/master/Kuadro%20dinamiko%20oinarria.PNG">
 </p>
 
 <p align="center">6. IBIL LASER enpresak egindako txasisa
