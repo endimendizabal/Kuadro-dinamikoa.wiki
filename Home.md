@@ -26,7 +26,9 @@ Segidan, Arduinoa erabili ordez ATMega[2] mikrokontrolagailua atera eta PCB[4] p
 
  <p align="center">2. Elikatze iturri plaka
 
-Honen Ondoren,  Circuitcam programan sartu eta LPKF imprimagailuan imprimitu genituen bi plakak. Kontuan izan behar dugu plaka hauek aurpegi batean inprimatuta daudela goiko aldean elementuak jartzeko.
+Honen Ondoren,  Circuitcam programan sartu eta LPKF imprimagailuan imprimitu genituen bi plakak.
+
+ Kontuan izan behar dugu plaka hauek aurpegi batean inprimatuta daudela goiko aldean elementuak jartzeko.
 <p align="center">
   <img width="460" height="300" src="https://github.com/endimendizabal/Kuadro-dinamikoa/blob/master/Captura.PNG%203.PNG">
 </p>
@@ -45,7 +47,7 @@ Bi plaka hauek soldatzean arduino programa egiten hasi ginen eta aldi berean ser
 
 <p align="center">5. txasisaren lehenengo prototipoa
 
-Geroago txukunago eta artistaren modura egiteko isis ares programan plano bat egin genuen erabiliko dugun pultsadore, led eta sentsore guztiekin. artxibo honek IBIL LASER enpresara bidali eta beraiek laser makina batean eraiki zuten.
+Geroago, txukunago eta artistaren nahietara moldatzeko, isis ares programan plano definitibo bat egin genuen erabiliko ditugun pultsadore, led eta sentsore guztien hutsuneak laserrez moztu ahal izateko. 
 
 <p align="center">
   <img width="300" height="400" src="https://github.com/endimendizabal/Kuadro-dinamikoa/blob/master/Captura.PNG%206.PNG">
