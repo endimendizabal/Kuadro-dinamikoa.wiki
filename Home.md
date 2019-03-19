@@ -68,12 +68,6 @@ Kableak ez apurtzeko edo tolesteko atzeko partean metrakilatozko xafla bat jarri
 <p align="center">7. Koadroa atzeko partetik muntatu aurretik
 
 
-## FUNTZIONAMENDUA
-
-Bi funtzionamendu diferente sortu ditugu proiektu honetan.
-lehendabizi ikusleak erraz ulertzeko 4 sakagailu jarri ditugu bakoitza led bat eta mugimendu bat edukiko du.
-Beste funtzionamendu bat interaktibotasuna handitzeko 2 sensorekin beste mugimendu batzuk egitea izan da.
-
 ### PCA9685<sup>1
 
 Plaka honek 16 servoak kontrolatzeko balio du, eta ATMega328p plakara konektatzen da I2C konexioarekin.
@@ -89,6 +83,16 @@ PCB bat diseinatu egin behar genuen ATmega dagoen PCB plaka eta PCA9685 plaka al
 ### PCB<sup>4
 
 Printed circuit board-eri deritzo ingelesez. Zirkuitu integratuak imprimatzen diren kobreko xaflak dira.
+
+## FUNTZIONAMENDUA
+
+Funtzionamendua hiru ataletan zatitu dezakegu:
+
+Lehenik eta behin, kuadro dinamikoa denez, elikadura txertatuta bukle moduko mugimendu ziklo batean sartuko da ikuslearen arreta bereganatzeko.
+
+Bigarrenik, ikuslearen arreta bereganatu dugunean, ikusleak berak lau botoi ikusiko ditu koadroaren behe aldean. Botoi horietako bakoitzak led bat du gainean, non sakatuta dagoen botoia zein den adieraziko digun. Botoi bakoitza mugimendu zehatz bati atxiki zaio.
+
+Azkenik, koadroak, ezker eta eskubi aldean bi sentsore ditu txertatuta. Hauek, botoien funtzionamendu bera dute. Hau da, sentsoreak edozer mugimendu detektatzen duela (20cm baino gertuago) atxikituta duen mugimendua martxan jarriko da. Botoiek bezala, sentsore bakoitzak mugimendu bat izango du atxikituta. Sentsorea aktibatu dela ohartzeko ordea, bere aldetik gertuen dauden bi led-ak piztuko dira.
 
 ## MARTXAN JARTZEA ETA DOIKETAK
 
